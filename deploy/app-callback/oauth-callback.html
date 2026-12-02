@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Notizen</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, sans-serif; background: #f7f5f0; color: #1b1d21; }
+    @media (prefers-color-scheme: dark) { body { background: #14161a; color: #eceae4; } }
+    main { max-width: 22rem; padding: 2rem 1.5rem; text-align: center; }
+    h1 { font-size: 1.4rem; margin: 0 0 .75rem; }
+    p { line-height: 1.5; margin: 0 0 1.5rem; }
+    a.knopf { display: block; padding: 1rem; border-radius: 12px; background: #3e6b8a; color: #fff; font-weight: 600; font-size: 1.1rem; text-decoration: none; }
+    a.knopf[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Anmeldung abgeschlossen</h1>
+    <p id="hinweis">Tippe auf den Knopf, um zur App zurückzukehren.</p>
+    <a id="zurueck" class="knopf" href="#">Zur App</a>
+    <p><a id="andere" href="#">Öffnet sich nichts? Anderer Weg</a></p>
+  </main>
+  <script src="/oauth-callback.js"></script>
+</body>
+</html>
